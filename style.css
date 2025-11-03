@@ -1,0 +1,255 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #F7F6F3;
+    height: 7em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+.logo {
+  max-height: 5em;
+  width: auto;
+  object-fit: contain;  
+}
+.header-lewo {
+    width:200px;
+    display: flex;
+}
+.header-prawo {
+    width: 200px;
+    margin-right: 30px;
+}
+.header-prawo h1 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+.przycisk_login, .przycisk_ulubione, .przycisk_sklep {
+  padding: 10px 20px;
+  border: none;
+  background-color: #5F5E4A;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 20px;
+  margin-left: 20px;
+  color:white;
+    transition: 0.3s;
+    height: 100%;
+    width: 7vw;
+}
+.przycisk_login:hover, .przycisk_ulubione:hover, .przycisk_sklep:hover {
+    background-color: #47473a;
+    transition: 0.3s;
+}
+aside {
+    width: 15%;
+    background-color: #F7F6F3;
+    margin: 5%;
+    padding: 20px;
+    min-height: 100vh
+}
+.gorny_aside {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.filtruj {
+    width:50%;
+    margin: 0;
+    font-size: 2vw;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.zresetuj {
+    margin: 0;
+    font-size: 1vw;
+    text-decoration: underline;
+    color: black
+}
+
+.szukaj {
+ width: 110%;
+ height: 100%;
+ margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.input_szukaj {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 7%;
+}
+.input_szukaj input {
+      width: 100%;
+          font-size: 1em;
+}
+.box_filtru {
+    width: 100%;
+    margin-top: 15px;
+    background-color: #5F5E4A;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    overflow: hidden;
+    color: white;
+    border-radius: 6px;
+}
+
+.header_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.dropdown {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    background-color: #5F5E4A   ;
+}
+
+.dropdown li {
+    padding: 10px;
+    border-top: 1px solid #fff;
+}
+
+.szukaj_lupka {
+  position: absolute;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #555;
+  transition: color 0.2s;
+  margin-top: 0.8%;
+  margin-left: 12%;
+  font-size: 1em;
+}
+main {
+background-color: #ffffff; 
+    margin-top: 7em; 
+    display: flex;
+}
+section {
+    /* background-color:blueviolet ; */
+    width: 60%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 5%;
+    flex-wrap: wrap;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.zdjecie {
+    position: relative;
+    background-color: #F7F6F3;
+    width: 23%;
+    height: 30em;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.zdjecie_zdjecia {
+    width: 100%;
+    height: auto;
+    transition: filter 0.3s, transform 0.3s;
+    display: block;
+}
+.zdjecie:hover .zdjecie_zdjecia {
+    filter: blur(8px);
+    transform: scale(1.05);
+}
+.overlay {
+    position: absolute;
+    top: -24%; left: -0%;
+    width: 100%; height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.3s;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 1.2rem;
+    flex-direction: column;
+    margin: 0
+}
+.zdjecie:hover .overlay {
+    opacity: 1;
+}
+.ostre_krawedzie {
+    overflow: hidden;
+}
+.nazwa_potrawy {
+margin-left: 8px;
+font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.zapisz_rodzic {
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+    margin-left: 8px;
+    height: 8%;
+        z-index: 10;
+}
+
+.brak-przepisow {
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+    color: #666;
+}
+#ladowanie {
+    font-size: 0    px;
+    color: #666;
+}
+.przepisy-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    width: 100%;
+}
+
+.zapisany {
+    background-color: #3d3d3d;
+    color: white;
+}
+
+.zapisz_rodzic button {
+    padding: 8px 16px;
+    border: none;
+    background-color: #5F5E4A;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: inherit;
+    color: white;
+    transition: 0.3s;
+}
+
+.zapisz_rodzic button:hover {
+    background-color: #47473a;
+    transition: 0.3s;
+}

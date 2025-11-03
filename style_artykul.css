@@ -1,0 +1,126 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* HEADER --------------------------------------------------------------------------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10vw;
+    align-items: center;
+    background-color: rgb(235, 235, 235);
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 9vh;
+    z-index: 100;
+    border-bottom: 2px solid rgb(176, 176, 176);
+}
+.wszystko {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(235, 235, 235);
+    position: fixed;
+    top: 0;
+    width: 79vw;
+    height: 9vh;
+    z-index: 100;
+    margin-bottom: 2px solid red;
+}
+h3 > b > a {
+    text-decoration: none;
+    color: black;
+}
+
+.srodek {
+    display: flex;
+    gap: 10vw;
+}
+/* MAIN ------------------------------------------------------------------------- */
+
+/* LEWO MAIN ------------------------------------------------------------------------- */
+
+/* PRAWO MAIN ------------------------------------------------------------------------ */
+
+
+/* FOOTER ---------------------------------------------------------------------------- */
+footer {
+    background-color: rgb(235, 235, 235);
+    border-top: 2px solid rgb(176, 176, 176);
+    margin: 0;
+    padding-left: 10vw;
+}
+.wszystko_foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items:flex-start;
+    background-color: rgb(235, 235, 235);
+    width: 79vw;
+    padding-bottom: 4vh;
+
+}
+.wszystko_foot > h1 {
+    width: 100%;
+}
+.about {
+    width: 30%;
+}
+.about > h2 {
+    text-align: center;
+}
+.newsletter > h5{
+    text-align: center;
+}
+.input_newsletter {
+    width: 100%;
+    height: 30px;
+    padding-left: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(212, 212, 212);
+    margin-bottom: 3%;
+    
+}
+.submit_newsletter {
+    width: 105%;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(76, 15, 71);
+    color: white;   
+    margin-bottom: 3%;
+}
+.sociale2 {
+    width: auto;
+    height: 50px;
+    padding-top:10px;
+    transition: all 0.3s ease;
+}
+.sociale2:hover{
+    transition: all 0.3s ease;
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+.sociale1 {
+    width: auto;
+    height: 50px;
+    padding-top:10px;
+    transition: all 0.3s ease;
+}
+.sociale1:hover {
+    transition: all 0.3s ease;
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+.linki {
+    display: flex;
+    justify-content: space-around;
+}
